@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+    background-color: brown;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+
+
+}
+.cabecalho a{
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+.conteudo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.conteudo img{
+    height: 200px;
+    width: 200px;
+    margin-top: 200px;
+    margin-bottom: 200px;
+}
+
+.conteudo2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.conteudo2 img{
+    height: 300px;
+    width: 200px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.rodape{
+    text-align: center;
+    height: 40px;
+    background-color: brown;
+    color: whitesmoke;
+    padding-top: 20px;
+}
+
+
+/* REPONSIVIDADE */
+@media(max-width: 768px){
+    .cabecalho{
+        flex-direction: column;
+        height: 90px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    .cabecalho a{
+        
+    }
+    h2{
+        display: none;
+    }
+}
+
+@media(max-width: 460px){
+    .conteudo {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 40px;
+        margin-bottom: 40px;
+        
+    }
+    .conteudo img{
+        height: 200px;
+        width: 200px;
+    }
+
+    .conteudo2{
+        flex-direction: column;
+        text-align: center;
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    .conteudo2 img{
+        height: 200px;
+        width: 200px;
+    }
+}
+@media (max-width: 375px){
+    .conteudo {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        
+    }
+    .conteudo img{
+        height: 150px;
+        width: 150px;
+    }
+
+    .conteudo2{
+        flex-direction: column;
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    .conteudo2 img{
+        height: 150px;
+        width: 150px;
+    }
+}
+@media (min-width: 769px){
+    .cabecalho{
+        flex-direction: column;
+        height: 90px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    .cabecalho a{
+        
+    }
+    h2{
+        display: none;
+    }
+    .conteudo {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 60px;
+        margin-bottom: 60px;
+        
+    }
+    .conteudo img{
+        height: 200px;
+        width: 200px;
+    }
+
+    .conteudo2{
+        flex-direction: column;
+        text-align: center;
+        margin-top: 60px;
+        margin-bottom: 60px;
+    }
+    .conteudo2 img{
+        height: 200px;
+        width: 200px;
+    }
+}
